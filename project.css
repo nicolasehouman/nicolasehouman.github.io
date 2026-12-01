@@ -1,0 +1,731 @@
+
+/* =========================================
+   NICOLAS EHOUMAN — PROFESSIONAL PORTFOLIO
+   SHARED CASE STUDY STYLESHEET
+   Version 1.0
+========================================= */
+
+
+/* =========================================
+   1. CASE STUDY HERO
+========================================= */
+
+.case-hero {
+    background: linear-gradient(
+        135deg,
+        var(--navy),
+        var(--navy-dark)
+    );
+    color: var(--white);
+    padding: 65px 0 55px;
+}
+
+.case-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #A8C2D5;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.case-breadcrumb a {
+    color: var(--teal-light);
+}
+
+.case-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.case-hero h1 {
+    max-width: 1100px;
+    font-size: clamp(30px, 4.5vw, 52px);
+    line-height: 1.25;
+    margin: 20px 0;
+}
+
+.case-subtitle {
+    color: #C7D6E2;
+    font-size: 18px;
+    max-width: 850px;
+}
+
+.case-meta {
+    color: #A8C2D5;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.case-hero .domain-tags {
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   2. QUANTITATIVE ACHIEVEMENTS
+========================================= */
+
+.case-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.2);
+
+    padding-top: 30px;
+    margin-top: 35px;
+}
+
+.case-kpi {
+    padding: 10px 0;
+}
+
+.case-kpi strong {
+    display: block;
+    font-family: var(--heading-font);
+    font-size: clamp(26px, 3vw, 40px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.case-kpi span {
+    font-size: 13px;
+    color: #A8C2D5;
+}
+
+
+/* =========================================
+   3. CASE STUDY NAVIGATION
+========================================= */
+
+.case-nav {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+.case-nav-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.case-nav a {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    transition: color var(--transition);
+}
+
+.case-nav a:hover,
+.case-nav a.active {
+    color: var(--teal);
+}
+
+.case-nav a.active {
+    border-bottom: 2px solid var(--teal);
+}
+
+
+/* =========================================
+   4. MAIN CONTENT LAYOUT
+========================================= */
+
+.case-main {
+    padding: 55px 0 80px;
+    background: var(--background);
+}
+
+.case-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 290px;
+    gap: 35px;
+    align-items: start;
+}
+
+.case-content {
+    min-width: 0;
+}
+
+.case-section {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 35px;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow);
+    scroll-margin-top: 110px;
+}
+
+.case-section h2 {
+    color: var(--navy);
+    font-size: clamp(23px, 3vw, 30px);
+    margin-bottom: 20px;
+}
+
+.case-section h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.case-section p:not(.section-label) {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.case-section ul,
+.case-section ol {
+    padding-left: 22px;
+    margin-bottom: 20px;
+}
+
+.case-section li {
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   5. PROJECT INFORMATION SIDEBAR
+========================================= */
+
+.case-sidebar {
+    position: sticky;
+    top: 110px;
+}
+
+.sidebar-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 23px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow);
+}
+
+.sidebar-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    border-bottom: 1px solid var(--border);
+    padding: 12px 0;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item span {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.info-item strong {
+    display: block;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sidebar-card .tool-tags {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   6. METHODOLOGY WORKFLOW
+========================================= */
+
+.workflow {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.workflow-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.step-number {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.workflow-step h3 {
+    margin: 0 0 7px;
+    font-size: 16px;
+}
+
+.workflow-step p {
+    margin: 0;
+    font-size: 14px !important;
+    color: var(--muted) !important;
+}
+
+
+/* =========================================
+   7. RESULT HIGHLIGHTS
+========================================= */
+
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.result-card {
+    padding: 22px;
+    background: var(--background);
+    border-left: 4px solid var(--teal);
+    border-radius: 7px;
+}
+
+.result-card strong {
+    display: block;
+    color: var(--teal);
+    font-family: var(--heading-font);
+    font-size: 28px;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.result-card span {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   8. TECHNICAL TABLES
+========================================= */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0;
+}
+
+.case-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.case-table th {
+    background: var(--navy);
+    color: var(--white);
+    text-align: left;
+    padding: 14px;
+    font-weight: 600;
+}
+
+.case-table td {
+    padding: 13px 14px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+}
+
+.case-table tbody tr:nth-child(even) {
+    background: var(--background);
+}
+
+.case-table tbody tr:hover {
+    background: #EDF5F5;
+}
+
+
+/* =========================================
+   9. PROJECT FIGURES AND CHARTS
+========================================= */
+
+.case-figure {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 20px;
+    margin: 25px 0;
+    background: var(--white);
+}
+
+.case-figure img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.case-figure figcaption {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.zoomable {
+    cursor: zoom-in;
+}
+
+.zoomable:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 4px;
+}
+
+.figure-placeholder {
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+
+    background: var(--background);
+    border: 2px dashed var(--border);
+    border-radius: 8px;
+
+    color: var(--muted);
+    padding: 25px;
+    font-size: 13px;
+}
+
+.figure-placeholder strong {
+    color: var(--navy);
+    font-size: 15px;
+}
+
+
+/* =========================================
+   10. SIMPLE COMPARATIVE BAR CHARTS
+========================================= */
+
+.comparison-chart {
+    padding: 20px 0;
+}
+
+.chart-row {
+    margin-bottom: 20px;
+}
+
+.chart-label {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.chart-track {
+    width: 100%;
+    height: 22px;
+    background: var(--background);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.chart-bar {
+    height: 100%;
+    width: var(--bar-width, 0%);
+    background: var(--teal);
+    border-radius: 5px;
+}
+
+.chart-bar.baseline {
+    background: #94A3B8;
+}
+
+.chart-note {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   11. COMPETENCIES DEMONSTRATED
+========================================= */
+
+.competency-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.competency-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+    background: var(--background);
+}
+
+.competency-card h3 {
+    font-size: 15px;
+    color: var(--navy);
+    margin: 0 0 10px;
+}
+
+.competency-card p {
+    color: var(--muted) !important;
+    font-size: 13px !important;
+    margin: 0;
+}
+
+
+/* =========================================
+   12. RECOMMENDATIONS AND LIMITATIONS
+========================================= */
+
+.recommendation-box {
+    background: #EAF5F2;
+    border-left: 4px solid var(--environmental);
+    border-radius: 7px;
+    padding: 22px;
+    margin: 20px 0;
+}
+
+.limitations-box {
+    background: #FAF6ED;
+    border-left: 4px solid var(--management);
+    border-radius: 7px;
+    padding: 22px;
+    margin: 20px 0;
+}
+
+.recommendation-box h3,
+.limitations-box h3 {
+    margin-top: 0;
+}
+
+
+/* =========================================
+   13. SUPPORTING RESOURCES
+========================================= */
+
+.resource-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.resource-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+
+    background: var(--background);
+}
+
+.resource-info strong {
+    display: block;
+    color: var(--navy);
+    font-size: 14px;
+}
+
+.resource-info span {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.resource-link {
+    color: var(--teal);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.resource-link:hover {
+    text-decoration: underline;
+}
+
+.resource-pending {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   14. PROJECT NAVIGATION
+========================================= */
+
+.case-bottom-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 25px 0;
+}
+
+.case-bottom-nav a {
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--white);
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 20px;
+}
+
+.case-bottom-nav a:hover {
+    border-color: var(--teal);
+    color: var(--teal);
+}
+
+
+/* =========================================
+   15. IMAGE LIGHTBOX
+========================================= */
+
+.image-lightbox {
+    background: #0D1D2D;
+    color: var(--white);
+
+    border: 1px solid #40566B;
+    border-radius: 12px;
+
+    width: min(92vw, 1200px);
+    max-height: 92vh;
+
+    padding: 20px;
+    margin: auto;
+}
+
+.image-lightbox::backdrop {
+    background: rgba(0,0,0,0.85);
+}
+
+.image-lightbox img {
+    display: block;
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+}
+
+.lightbox-caption {
+    text-align: center;
+    font-size: 13px;
+    color: #C7D6E2;
+    margin: 15px 0 0;
+}
+
+.lightbox-close {
+    display: block;
+    margin: 0 0 15px auto;
+    background: transparent;
+    border: 1px solid #A8C2D5;
+    color: var(--white);
+    font-size: 24px;
+    border-radius: 6px;
+    padding: 5px 12px;
+}
+
+
+/* =========================================
+   16. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .case-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .case-sidebar {
+        position: static;
+    }
+
+    .case-kpis {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .case-hero {
+        padding: 40px 0;
+    }
+
+    .case-main {
+        padding: 30px 0;
+    }
+
+    .case-section {
+        padding: 22px;
+        scroll-margin-top: 20px;
+    }
+
+    .case-nav-inner {
+        gap: 15px;
+    }
+
+    .case-nav a {
+        font-size: 12px;
+    }
+
+    .case-layout {
+        gap: 20px;
+    }
+
+    .result-grid,
+    .competency-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .workflow-step {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .case-figure {
+        padding: 10px;
+    }
+
+    .sidebar-card {
+        padding: 20px;
+    }
+
+}

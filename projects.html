@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore Nicolas Ehouman's environmental engineering, data analytics and project management portfolio.">
+
+    <title>Projects | Nicolas Ehouman</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="projects.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="brand">
+                <span class="logo">NE</span>
+
+                <span class="brand-name">
+                    Nicolas Ehouman
+                    <small>E.I.T. | PMP®</small>
+                </span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#expertise">Expertise</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="index.html#competencies">Competencies</a></li>
+                <li><a href="index.html#credentials">Credentials</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE INTRODUCTION -->
+
+    <section class="page-hero">
+
+        <div class="container">
+
+            <a href="index.html" class="breadcrumb">
+                Home
+            </a>
+
+            <span class="breadcrumb-divider"> / Projects</span>
+
+            <p class="eyebrow">PROFESSIONAL PORTFOLIO</p>
+
+            <h1>Project Library</h1>
+
+            <p>
+                Explore my academic research, applied analytical studies
+                and professional experience across environmental engineering,
+                data analytics and project management.
+            </p>
+
+            <div class="library-stats">
+
+                <div>
+                    <strong id="total-projects">0</strong>
+                    <span>Projects & Experiences</span>
+                </div>
+
+                <div>
+                    <strong>3</strong>
+                    <span>Professional Disciplines</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECT LIBRARY -->
+
+    <main class="section project-library">
+
+        <div class="container">
+
+            <p class="section-label">
+                EXPLORE MY WORK
+            </p>
+
+            <h2>Engineering, Analytics & Project Delivery</h2>
+
+            <div class="library-controls">
+
+                <label for="project-search">
+                    Search projects
+                </label>
+
+                <input
+                    type="search"
+                    id="project-search"
+                    class="search-input"
+                    placeholder="Search Python, climate, wastewater, machine learning...">
+
+                <div class="project-filters"
+                    role="group"
+                    aria-label="Filter projects by discipline">
+
+                    <button
+                        class="filter-button active"
+                        data-filter="all"
+                        aria-pressed="true">
+                        All Projects
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="environmental"
+                        aria-pressed="false">
+                        Environmental Engineering
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="analytics"
+                        aria-pressed="false">
+                        Data Analytics & AI
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="management"
+                        aria-pressed="false">
+                        Project Management
+                    </button>
+
+                </div>
+
+                <label for="project-type">
+                    Project type
+                </label>
+
+                <select id="project-type" class="type-select">
+
+                    <option value="all">
+                        All project types
+                    </option>
+
+                    <option value="academic">
+                        Academic Projects
+                    </option>
+
+                    <option value="study">
+                        Applied Academic Studies
+                    </option>
+
+                    <option value="professional">
+                        Professional Experience
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- RESULT COUNT -->
+
+            <p id="project-count"
+                class="filter-result-count"
+                aria-live="polite">
+            </p>
+
+
+            <!-- DYNAMIC PROJECT CARDS -->
+
+            <div id="project-library-grid"
+                class="project-library-grid">
+            </div>
+
+
+            <!-- EMPTY SEARCH STATE -->
+
+            <div id="no-projects"
+                class="empty-state"
+                hidden>
+
+                <h3>No matching projects</h3>
+
+                <p>
+                    Try another keyword or change your filters.
+                </p>
+
+                <button id="reset-filters"
+                    class="btn btn-primary">
+                    Reset Filters
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact">
+
+        <div class="container">
+
+            <h2>Interested in my work?</h2>
+
+            <p>
+                Connect with me to discuss engineering,
+                analytical solutions and project delivery.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="index.html#contact">
+                    Contact Me
+                </a>
+
+                <a href="https://github.com/nicolasehouman"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                &copy; 2026 Nicolas Ehouman.
+                All rights reserved.
+            </p>
+
+            <p>
+                Environmental Engineering |
+                Data Analytics & AI |
+                Project Management
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
