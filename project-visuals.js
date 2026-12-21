@@ -5,7 +5,7 @@
   const base = new URL('.', document.currentScript.src);
   const css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = new URL('project-visuals.css', base);
+  css.href = new URL('project-visuals.css?v=20261221-2', base);
   document.head.append(css);
   const covers = {
     P01: ['municipal-wastewater', 1, 0, 0, 'Illustrative municipal wastewater treatment plant'],
