@@ -409,7 +409,7 @@ published: true
         ],
 
         slug: "student-performance",
-        published: false
+        published: true
     }
 
 ];
