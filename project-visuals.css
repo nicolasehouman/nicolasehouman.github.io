@@ -1,0 +1,182 @@
+/* Shared project covers. Card thumbnails retain their clean rounded presentation. */
+.pv-photo {
+  margin: 0;
+  display: block;
+  aspect-ratio: 3 / 2;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #dce6e7;
+  background-repeat: no-repeat;
+  background-size: 200% 200%;
+  background-position: var(--pv-x) var(--pv-y);
+}
+.pv-tile { margin-bottom: 20px; flex-shrink: 0; }
+
+/* Header imagery sits in the navy hero, with no visible rectangle or outline. */
+.pv-hero-row {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(240px, 37%);
+  gap: clamp(12px, 2vw, 32px);
+  align-items: center;
+}
+.pv-hero-copy { min-width: 0; position: relative; z-index: 1; }
+.pv-hero-copy h1 { overflow-wrap: anywhere; }
+.pv-hero-figure { min-width: 0; margin: 0; }
+.pv-hero-photo {
+  width: 100%;
+  border-radius: 0;
+  border: 0;
+  box-shadow: none;
+  background-color: transparent;
+  opacity: .94;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 24%, #000 81%, transparent), linear-gradient(to bottom, transparent, #000 15%, #000 83%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 24%, #000 81%, transparent), linear-gradient(to bottom, transparent, #000 15%, #000 83%, transparent);
+  mask-composite: intersect;
+}
+.pv-library-photo { background-size: cover; background-position: center; }
+.pv-cover-disclosure { font-size: 11px; opacity: .75; margin-top: 8px; }
+@media (max-width: 850px) {
+  .pv-hero-row { grid-template-columns: 1fr; gap: 12px; }
+  .pv-hero-figure { width: 100%; max-width: 620px; margin-inline: auto; }
+  .pv-hero-photo {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 14%, #000 86%, transparent), linear-gradient(to bottom, transparent, #000 16%, #000 84%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 14%, #000 86%, transparent), linear-gradient(to bottom, transparent, #000 16%, #000 84%, transparent);
+  }
+}
+
+/* Project Library only: a cinematic, full-height photo blended with navy.
+   Unlike the smaller case-study covers, it reaches the hero's outer edges. */
+.page-hero.pv-library-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: clamp(450px, 38vw, 620px);
+  background: var(--navy-dark, #0D1D2D);
+}
+.pv-library-hero > .container {
+  position: relative;
+  z-index: 1;
+}
+.pv-library-hero > .pv-library-backdrop {
+  position: absolute;
+  z-index: 0;
+  inset: 0 0 0 auto;
+  width: 75%;
+  height: 100%;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background-color: transparent;
+  background-size: cover;
+  background-position: center 66%;
+  opacity: 1;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.04) 13%, rgba(0,0,0,.30) 30%, rgba(0,0,0,.83) 53%, #000 68%);
+  mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.04) 13%, rgba(0,0,0,.30) 30%, rgba(0,0,0,.83) 53%, #000 68%);
+}
+.pv-library-hero > .pv-library-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(13,29,45,.12), transparent 65%);
+}
+.page-hero.pv-library-hero > .container > p:not(.eyebrow) {
+  max-width: min(570px, 49%);
+  color: #d6e2eb;
+}
+.pv-library-hero .library-stats {
+  width: 49%;
+  max-width: 570px;
+  gap: clamp(24px, 3vw, 55px);
+}
+@media (max-width: 850px) {
+  .page-hero.pv-library-hero {
+    min-height: 0;
+    padding: 40px 0 225px;
+    display: block;
+  }
+  .pv-library-hero > .pv-library-backdrop {
+    inset: auto 0 0;
+    width: 100%;
+    height: 305px;
+    background-position: center 69%;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,.28) 22%, #000 58%);
+    mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,.28) 22%, #000 58%);
+  }
+  .page-hero.pv-library-hero > .container > p:not(.eyebrow),
+  .pv-library-hero .library-stats { width: 100%; max-width: 100%; }
+}
+
+/* All case-study headers: full-bleed images using the same navy fade as the
+   validated Project Library. Existing title, metadata, KPI markup stay intact. */
+.case-hero.pv-case-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--navy-dark, #0D1D2D);
+}
+.pv-case-hero > .container {
+  position: relative;
+  z-index: 1;
+}
+.pv-case-hero > .pv-case-backdrop {
+  position: absolute;
+  z-index: 0;
+  inset: 0 0 0 auto;
+  width: 75%;
+  height: 100%;
+  container-type: size;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.04) 13%, rgba(0,0,0,.30) 30%, rgba(0,0,0,.83) 53%, #000 68%);
+  mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.04) 13%, rgba(0,0,0,.30) 30%, rgba(0,0,0,.83) 53%, #000 68%);
+}
+.pv-case-backdrop > .pv-case-image {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  /* Center a single 3:2 tile and cover the viewport without showing neighbors. */
+  width: 100%;
+  width: max(100cqw, 150cqh);
+  height: auto;
+  aspect-ratio: 3 / 2;
+  background-size: 200% 200%;
+  background-color: transparent;
+  border-radius: 0;
+}
+.pv-case-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* The lower KPI row retains high contrast, including its rightmost figure. */
+  background: linear-gradient(to top, rgba(13,29,45,.96) 0%, rgba(13,29,45,.86) 21%, rgba(13,29,45,.48) 40%, rgba(13,29,45,.06) 68%);
+}
+.pv-case-hero > .container > h1 { max-width: 61%; overflow-wrap: break-word; text-shadow: 0 2px 16px rgba(13,29,45,.65); }
+.pv-case-hero > .container > .case-subtitle,
+.pv-case-hero > .container > .case-meta,
+.pv-case-hero > .container > .eyebrow,
+.pv-case-hero > .container > .domain-tags { max-width: 58%; }
+.pv-case-hero .case-kpis { position: relative; z-index: 1; }
+.pv-case-hero .case-kpis, .pv-case-hero .case-meta, .pv-case-hero .case-subtitle { text-shadow: 0 1px 6px rgba(13,29,45,.55); }
+@media (max-width: 850px) {
+  .pv-case-hero > .container > h1,
+  .pv-case-hero > .container > .case-subtitle,
+  .pv-case-hero > .container > .case-meta,
+  .pv-case-hero > .container > .eyebrow,
+  .pv-case-hero > .container > .domain-tags { max-width: 100%; }
+  .pv-case-hero > .pv-case-backdrop {
+    width:100%;
+    height: min(440px,100%);
+    bottom: auto;
+    opacity:.52;
+    -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.18), #000 75%);
+    mask-image: linear-gradient(to right, rgba(0,0,0,.18), #000 75%);
+  }
+  .pv-case-backdrop::after {
+    background: linear-gradient(to top, #0D1D2D 0%, rgba(13,29,45,.72) 42%, rgba(13,29,45,.38) 100%);
+  }
+}

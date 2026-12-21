@@ -375,3 +375,9 @@ function initializeCompetencySearch() {
     skillsGrid.before(searchContainer);
 
 }
+// Load shared project visuals
+(() => {
+    const script = document.createElement("script");
+    script.src = new URL("project-visuals.js", document.currentScript.src).href;
+    document.head.appendChild(script);
+})();

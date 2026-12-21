@@ -1,0 +1,29 @@
+NICOLAS EHOUMAN — PORTFOLIO COVER VISUALS
+1. Extract this ZIP. Copy project-visuals.js, project-visuals.css and assets into
+   your nicolasehouman.github.io project folder. Merge the assets folder.
+   Do not delete or replace main.js, projects.js, project.js or existing project pages.
+
+2. In VS Code, append the following identical block at the END of each of the
+   three existing files: main.js, projects.js and project.js. Save each file.
+
+// Load shared project visuals
+(() => {
+    const script = document.createElement("script");
+    script.src = new URL("project-visuals.js", document.currentScript.src).href;
+    document.head.appendChild(script);
+})();
+
+3. Use Live Server. Check Home, Project Library, all three available case-study
+   pages, the search and category filters, and narrow the browser window to test
+   the mobile layout. The library's counts and published flags should be unchanged.
+   P12's old visible metrics will be updated by the visual script when the original
+   87.3% card is detected; the underlying data in projects.js should eventually
+   be updated for consistency. The project is not published automatically.
+
+The four image atlases contain independent AI-generated illustrative photographs;
+the CSS shows only the corresponding tile, not the whole atlas. They do not
+document actual project locations or activity. The original charts and maps
+inside each project page remain untouched.
+
+All future case studies that use the existing case-hero, domain-tags, case-kpis
+layout and project.js will receive their assigned cover automatically.

@@ -375,7 +375,7 @@ published: true
         ],
 
         slug: "wine-profitability",
-        published: false
+        published: true
     },
 
     {
@@ -824,3 +824,9 @@ document.addEventListener("DOMContentLoaded", () => {
     renderProjects();
 
 });
+// Load shared project visuals
+(() => {
+    const script = document.createElement("script");
+    script.src = new URL("project-visuals.js", document.currentScript.src).href;
+    document.head.appendChild(script);
+})();
