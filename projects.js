@@ -246,7 +246,7 @@ const projects = [
         ],
 
         slug: "bixi-optimization",
-        published: false
+        published: true
     },
 
     {
