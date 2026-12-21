@@ -15,7 +15,7 @@
     <script src="main.js" defer></script>
 </head>
 
-<body>
+<body class="portfolio-home">
 
     <!-- NAVIGATION -->
     <header class="header">
@@ -32,11 +32,13 @@
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#experience">Journey</a></li>
                 <li><a href="#expertise">Expertise</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="#competencies">Competencies</a></li>
                 <li><a href="#credentials">Credentials</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><a class="nav-resume" href="resume.html">Résumé</a></li>
             </ul>
 
         </nav>
@@ -45,97 +47,94 @@
 
     <!-- HERO SECTION -->
     <section id="home" class="hero">
-
         <div class="container">
-
-            <p class="eyebrow">PROFESSIONAL PORTFOLIO</p>
-
-            <h1>Nicolas Ehouman, E.I.T., PMP®</h1>
-
-            <h2>
-                Engineering Expertise.<br>
-                Data-Driven Insights.<br>
-                Effective Project Delivery.
-            </h2>
-
-            <p class="hero-description">
-                Bilingual engineering and project management
-                professional with over eight years of experience,
-                combining environmental engineering, data analytics
-                and project management to support sustainable
-                infrastructure and evidence-based decision-making.
-            </p>
-
-            <div class="hero-buttons">
-<a href="projects.html" class="btn btn-primary">
-    Explore My Projects
-</a>
-
-                <a href="#contact" class="btn btn-secondary">
-                    Let's Connect
-                </a>
+            <div class="hero-layout">
+                <div class="hero-copy">
+                    <p class="eyebrow">ENGINEERING &amp; PROJECT MANAGEMENT</p>
+                    <h1>Nicolas Ehouman <span>E.I.T. · PMP®</span></h1>
+                    <h2>Engineering solutions.<br>Data-driven decisions.</h2>
+                    <p class="hero-domains">Environmental Engineering · Data Analytics &amp; AI · Project Management</p>
+                    <p class="hero-description">Bilingual engineering and project management professional with 8+ years of experience across industrial operations, capital projects and infrastructure. Combining engineering expertise, analytics and project controls to improve performance and support sustainable project delivery.</p>
+                    <div class="hero-buttons">
+                        <a href="projects.html" class="btn btn-primary">Explore My Projects</a>
+                        <a href="resume.html" class="btn btn-secondary">View Résumé</a>
+                        <a href="#contact" class="hero-contact">Let's connect</a>
+                    </div>
+                </div>
+                <figure class="hero-portrait">
+                    <img src="assets/images/nicolas-ehouman-profile.webp" alt="Portrait of Nicolas Ehouman" width="2000" height="2000" fetchpriority="high">
+                </figure>
             </div>
-
             <div class="hero-stats">
-
-                <div class="stat">
-                    <h3>8+</h3>
-                    <p>Years of Experience</p>
-                </div>
-
-                <div class="stat">
-                    <h3>3</h3>
-                    <p>Professional Disciplines</p>
-                </div>
-
-                <div class="stat">
-                    <h3>10+</h3>
-                    <p>Projects & Experiences</p>
-                </div>
-
+                <div class="stat"><h3>8+</h3><p>Years of experience</p></div>
+                <div class="stat"><h3>$200M+</h3><p>Federal infrastructure portfolio supported</p></div>
+                <div class="stat"><h3>$7M+</h3><p>Capital projects contributed to</p></div>
             </div>
-
         </div>
-
     </section>
-
 
     <!-- ABOUT ME -->
     <section id="about" class="section">
-
         <div class="container">
-
-            <p class="section-label">01 / ABOUT ME</p>
-
-            <h2>Professional Profile</h2>
-
-            <p>
-                I am a bilingual engineering and project management
-                professional with a background in chemical engineering,
-                currently pursuing a Master of Engineering in
-                Environmental Engineering at Concordia University
-                and a Certificate in Applied AI & Data Analytics
-                for Business at McGill University.
-            </p>
-
-            <p>
-                My multidisciplinary background enables me to combine
-                engineering principles, quantitative analysis and
-                project management methodologies to solve complex
-                technical and operational problems.
-            </p>
-
+            <h2>About Me</h2>
+            <div class="about-layout">
+                <div class="about-story">
+                    <p>I’m a bilingual engineering and project management professional (E.I.T., PMP®) with <strong>8+ years of experience</strong> across industrial operations, capital projects and infrastructure. My academic background combines Chemical Engineering, Environmental Engineering at Concordia University, Applied AI and Data Analytics for Business at McGill University, and Project Management at MacEwan University.</p>
+                    <p>Throughout my career, I have developed strong competencies in project planning, coordination, cost control, risk management, operational performance improvement and collaboration with multidisciplinary teams and stakeholders.</p>
+                    <p>I focus on practical results and enjoy working collaboratively. I have contributed to over $7 million in capital and infrastructure projects, helping improve production capacity, energy efficiency and equipment reliability.</p>
+                    <p>Today, I support project management and controls for a $200M+ federal infrastructure portfolio, working closely with project teams on cost, schedules, risks, stakeholder coordination and project deliverables.</p>
+                    <p>What motivates me is seeing a complex project move from an idea or operational challenge to a concrete result. I enjoy bringing together people, technical requirements, data, resources and priorities to solve problems and improve project and operational performance.</p>
+                    <p>I am particularly interested in engineering-intensive environments where infrastructure, technology, data analytics, operational performance and environmental sustainability intersect.</p>
+                </div>
+                <aside class="profile-summary">
+                    <h3>Professional profile</h3>
+                    <dl>
+                        <dt>Credentials</dt><dd>E.I.T. (APEGA), PMP®</dd>
+                        <dt>Location</dt><dd>Canada</dd>
+                        <dt>Languages</dt><dd>English &amp; French</dd>
+                        <dt>Education</dt><dd>Environmental Engineering (Concordia University); Chemical Engineering; Applied AI &amp; Data Analytics; Project Management</dd>
+                    </dl>
+                    <a href="resume.html" class="profile-download">View Résumé</a>
+                </aside>
+            </div>
         </div>
-
     </section>
 
+    <!-- PROFESSIONAL JOURNEY -->
+    <section id="experience" class="section alternate">
+        <div class="container">
+            <h2>Professional Journey</h2>
+            <div class="journey-list">
+                <article class="journey-item">
+                    <div class="journey-date">2026 – Present · Canada</div>
+                    <h3>Jacques Cartier and Champlain Bridges Incorporated (JCCBI)</h3>
+                    <p>Project Management Intern — Federal Infrastructure</p>
+                </article>
+                <article class="journey-item">
+                    <div class="journey-date">2025 – 2026 · Canada</div>
+                    <h3>City of Saskatoon</h3>
+                    <p>Field Operations Crew Leader</p>
+                </article>
+                <article class="journey-item">
+                    <div class="journey-date">2017 – 2023 · Côte d’Ivoire</div>
+                    <h3>Imperial Brands</h3>
+                    <ul class="experience-roles">
+                        <li>Industrial Projects &amp; Operations Manager</li>
+                        <li>Maintenance &amp; Reliability Manager</li>
+                        <li>Project Manager Assistant</li>
+                    </ul>
+                </article>
+            </div>
+            <a class="btn btn-primary journey-resume" href="resume.html">View Résumé</a>
+        </div>
+    </section>
 
     <!-- PROFESSIONAL EXPERTISE -->
-    <section id="expertise" class="section alternate">
+    <section id="expertise" class="section">
 
         <div class="container">
 
-            <p class="section-label">02 / PROFESSIONAL EXPERTISE</p>
+            <p class="section-label">PROFESSIONAL EXPERTISE</p>
 
             <h2>Where Engineering Meets Data and Strategy</h2>
 
@@ -215,7 +214,7 @@
 
         <div class="container">
 
-            <p class="section-label">03 / SELECTED WORK</p>
+            <p class="section-label">SELECTED WORK</p>
 
             <h2>Featured Projects</h2>
 
@@ -328,7 +327,7 @@
 
         <div class="container">
 
-            <p class="section-label">04 / TECHNICAL CAPABILITIES</p>
+            <p class="section-label">TECHNICAL CAPABILITIES</p>
 
             <h2>Competencies & Technical Tools</h2>
 
@@ -363,7 +362,7 @@
 
         <div class="container">
 
-            <p class="section-label">05 / QUALIFICATIONS</p>
+            <p class="section-label">QUALIFICATIONS</p>
 
             <h2>Education & Professional Credentials</h2>
 
@@ -382,12 +381,12 @@
                 <article class="credential-card">
                     <h3>Master of Engineering</h3>
                     <p>Environmental Engineering</p>
-                    <p>Concordia University — In progress</p>
+                    <p>Concordia University</p>
                 </article>
 
                 <article class="credential-card">
-                    <h3>Applied AI & Data Analytics for Business</h3>
-                    <p>McGill University — In progress</p>
+                    <h3>Certificate in Applied AI &amp; Data Analytics for Business</h3>
+                    <p>McGill University</p>
                 </article>
 
                 <article class="credential-card">
@@ -396,8 +395,8 @@
                 </article>
 
                 <article class="credential-card">
-                    <h3>ISO 14001:2015 Lead Auditor</h3>
-                    <p>Environmental Management Systems</p>
+                    <h3>Certificate in Project Management</h3>
+                    <p>MacEwan University</p>
                 </article>
 
             </div>
@@ -412,7 +411,7 @@
 
         <div class="container">
 
-            <p class="section-label">06 / PROFESSIONAL CONNECTIONS</p>
+            <p class="section-label">PROFESSIONAL CONNECTIONS</p>
 
             <h2>Let's Connect</h2>
 
@@ -423,6 +422,8 @@
             </p>
 
             <div class="contact-links">
+                <a href="https://www.linkedin.com/in/nicolas-nguetta/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:nikolas.nguetta@gmail.com">Email</a>
 
                 <a href="https://github.com/nicolasehouman"
                     target="_blank" rel="noopener noreferrer">
