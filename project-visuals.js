@@ -21,6 +21,7 @@
     P11: ['fire-alarm-forecasting', 3, 0, 100, 'Illustrative municipal fire station and fire engine'],
     P12: ['wine-profitability', 3, 100, 100, 'Illustrative wine quality-testing laboratory'],
     P13: ['student-performance', 4, 0, 0, 'Illustrative university learning environment'],
+    P14: ['industrial-flooring', null, 50, 50, 'Illustrative primary processing workshop with industrial flooring'],
     library: ['library', null, 50, 50, 'AI-generated illustration of a professional research library with curved bookshelves and a world map']
   };
   const normalize = str => str.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -29,7 +30,7 @@
     ['historical future climate analytics','P07'],['infrastructure project controls','P10'],
     ['fire alarm workload','P11'],['wine profitability','P12'],['student performance','P13'],
     ['municipal wastewater','P01'],['ammonia fate','P02'],['environmental impact assessment','P03'],
-    ['methane mitigation','P04'],['industrial ventilation','P05'],['bixi demand forecasting','P09']
+    ['methane mitigation','P04'],['industrial ventilation','P05'],['industrial flooring rehabilitation','P14'],['bixi demand forecasting','P09']
   ];
   function photo(id, className) {
     const cover = covers[id];
@@ -39,10 +40,10 @@
     el.className = 'pv-photo ' + className;
     el.setAttribute('role','img');
     el.setAttribute('aria-label',alt);
-    const filename = id === 'library' ? 'library-cover.png' : id === 'P05' ? 'industrial-ventilation-cover.png' : 'covers-' + sheet + '.png';
+    const filename = id === 'library' ? 'library-cover.png' : sheet === null ? cover[0] + '-cover.png' : 'covers-' + sheet + '.png';
     el.style.backgroundImage = 'url("' + new URL('assets/images/projects/' + filename,base).href + '")';
     if (id === 'library') el.classList.add('pv-library-photo');
-    if (id === 'P05') { el.style.backgroundSize = 'cover'; el.style.backgroundPosition = 'center'; }
+    if (sheet === null && id !== 'library') { el.style.backgroundSize = 'cover'; el.style.backgroundPosition = 'center'; }
     el.style.setProperty('--pv-x',x+'%');
     el.style.setProperty('--pv-y',y+'%');
     return el;

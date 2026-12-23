@@ -411,7 +411,39 @@ published: true
 
         slug: "student-performance",
         published: true
-    }
+    },
+    {
+    id: "P14",
+    title: "Industrial Flooring Rehabilitation & Epoxy Floor Installation",
+    location: "Côte d'Ivoire",
+    institution: "Imperial Brands",
+    period: "2021–2022",
+    type: "professional",
+    contribution: "Project Manager",
+
+    domains: ["management"],
+
+    metric: "4,000 m²",
+    metricLabel: "Industrial flooring rehabilitated",
+
+    description:
+        "Led a C$140K industrial flooring rehabilitation project, managing competitive procurement, adaptive construction scheduling, contractor performance and technical quality compliance without requiring a dedicated production shutdown.",
+
+    tools: [
+        "Capital Project Management",
+        "Industrial Facility Rehabilitation",
+        "Adaptive Scheduling",
+        "Technical Specifications",
+        "Competitive Tendering",
+        "Contractor Management",
+        "Quality Assurance",
+        "Risk Management",
+        "Operational Continuity"
+    ],
+
+    slug: "industrial-flooring",
+    published: true
+}
 
 ];
 
