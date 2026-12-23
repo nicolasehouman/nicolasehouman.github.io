@@ -91,7 +91,7 @@ const projects = [
         ],
 
         slug: "wheeler-river-eia",
-        published: false
+        published: true
     },
 
     {
