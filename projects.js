@@ -124,7 +124,7 @@ const projects = [
         ],
 
         slug: "methane-mitigation",
-        published: false
+        published: true
     },
 
     {
