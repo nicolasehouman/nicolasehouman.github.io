@@ -62,12 +62,12 @@ const projects = [
         ],
 
         slug: "ammonia-transport",
-        published: false
+        published: true
     },
 
     {
         id: "P03",
-        title: "Environmental Impact Assessment — Wheeler River",
+        title: "Environmental Impact Assessment - Wheeler River",
         location: "Saskatchewan, Canada",
         institution: "Concordia University",
         period: "Winter 2026",
