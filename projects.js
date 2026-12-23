@@ -215,7 +215,7 @@ const projects = [
         ],
 
         slug: "whitehorse-climate",
-        published: false
+        published: true
     },
 
     {
