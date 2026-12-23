@@ -275,7 +275,7 @@ const projects = [
         ],
 
         slug: "bixi-demand-forecasting",
-        published: false
+        published: true
     },
 
     {
