@@ -184,7 +184,7 @@ const projects = [
         ],
 
         slug: "montreal-extreme-heat",
-        published: false
+        published: true
     },
 
     {
