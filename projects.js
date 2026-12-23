@@ -475,6 +475,40 @@ published: true
 
     slug: "industrial-compressed-air",
     published: true
+},
+{
+    id: "P16",
+    title: "Primary Tobacco Processing Plant Modernization & Capacity Expansion",
+    location: "Côte d'Ivoire",
+    institution: "Imperial Brands",
+    period: "2018–2022 (approx.)",
+    type: "professional",
+    contribution: "Project Coordinator",
+
+    domains: ["management"],
+
+    metric: "C$4.6M",
+    metricLabel: "Capital modernization program · 50% capacity increase",
+
+    description:
+        "Contributed to a major three-phase industrial modernization program involving mechanical equipment replacement, industrial automation and production capacity expansion from 8,000 to 12,000 tonnes annually, while maintaining operational continuity.",
+
+    tools: [
+        "Capital Project Management",
+        "Industrial Engineering",
+        "Brownfield Modernization",
+        "Industrial Automation",
+        "Project Coordination",
+        "Project Controls",
+        "Risk Management",
+        "Contractor Coordination",
+        "Safety Management",
+        "Commissioning",
+        "Operational Readiness"
+    ],
+
+    slug: "primary-plant-modernization",
+    published: true
 }
 
 ];
