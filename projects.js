@@ -128,33 +128,34 @@ const projects = [
     },
 
     {
-        id: "P05",
-        title: "Banking Efficiency & Resource Optimization",
-        location: "Brazil",
-        institution: "Concordia University",
-        period: "Winter 2026",
-        type: "academic",
-        contribution: "Team project",
+       id: "P05",
+title: "Industrial Ventilation & Workplace Thermal Improvement",
+location: "Côte d'Ivoire",
+institution: "Imperial Brands",
+period: "2022–2023",
+type: "professional",
+contribution: "Project Manager",
 
-        domains: ["analytics"],
+domains: ["management"],
 
-        metric: "370",
-        metricLabel: "Team-based optimization problems",
+metric: "10%",
+metricLabel: "Ambient temperature reduction",
 
-        description:
-            "Collaborative study of operational and scale efficiency across 37 commercial banks using Data Envelopment Analysis and linear programming.",
+description:
+    "Led a C$70K industrial infrastructure improvement project, delivering 14 roof-mounted turbine ventilators through technical specifications, competitive tendering, contractor coordination and formal project closeout.",
 
-        tools: [
-            "DEA",
-            "CCR",
-            "BCC",
-            "Python",
-            "Gurobi",
-            "Operations Research"
-        ],
+tools: [
+    "Capital Project Management",
+    "Industrial Ventilation",
+    "Technical Specifications",
+    "Competitive Tendering",
+    "Contractor Management",
+    "Project Controls",
+    "Risk Management"
+],
 
-        slug: "banking-efficiency",
-        published: false
+slug: "industrial-ventilation",
+published: true
     },
 
     {

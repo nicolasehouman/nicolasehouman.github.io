@@ -5,14 +5,14 @@
   const base = new URL('.', document.currentScript.src);
   const css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = new URL('project-visuals.css?v=20261221-2', base);
+  css.href = new URL('project-visuals.css', base);
   document.head.append(css);
   const covers = {
     P01: ['municipal-wastewater', 1, 0, 0, 'Illustrative municipal wastewater treatment plant'],
     P02: ['ammonia-transport', 1, 100, 0, 'Illustrative river and urban shoreline'],
     P03: ['wheeler-river-eia', 1, 0, 100, 'Illustrative industrial wellfield and prairie'],
     P04: ['methane-mitigation', 1, 100, 100, 'Illustrative landfill gas collection infrastructure'],
-    P05: ['banking-efficiency', 2, 0, 0, 'Illustrative financial district architecture'],
+    P05: ['industrial-ventilation', null, 50, 50, 'AI-generated illustration of a generic industrial roof with turbine ventilators'],
     P06: ['montreal-extreme-heat', 2, 100, 0, 'Illustrative summer urban residential buildings'],
     P07: ['whitehorse-climate', 2, 0, 100, 'Illustrative northern river valley and mountains'],
     P08: ['bixi-optimization', 2, 100, 100, 'Illustrative urban bike-sharing station'],
@@ -29,7 +29,7 @@
     ['historical future climate analytics','P07'],['infrastructure project controls','P10'],
     ['fire alarm workload','P11'],['wine profitability','P12'],['student performance','P13'],
     ['municipal wastewater','P01'],['ammonia fate','P02'],['environmental impact assessment','P03'],
-    ['methane mitigation','P04'],['banking efficiency','P05'],['bixi demand forecasting','P09']
+    ['methane mitigation','P04'],['industrial ventilation','P05'],['bixi demand forecasting','P09']
   ];
   function photo(id, className) {
     const cover = covers[id];
@@ -39,9 +39,10 @@
     el.className = 'pv-photo ' + className;
     el.setAttribute('role','img');
     el.setAttribute('aria-label',alt);
-    const filename = id === 'library' ? 'library-cover.png' : 'covers-' + sheet + '.png';
+    const filename = id === 'library' ? 'library-cover.png' : id === 'P05' ? 'industrial-ventilation-cover.png' : 'covers-' + sheet + '.png';
     el.style.backgroundImage = 'url("' + new URL('assets/images/projects/' + filename,base).href + '")';
     if (id === 'library') el.classList.add('pv-library-photo');
+    if (id === 'P05') { el.style.backgroundSize = 'cover'; el.style.backgroundPosition = 'center'; }
     el.style.setProperty('--pv-x',x+'%');
     el.style.setProperty('--pv-y',y+'%');
     return el;
