@@ -33,7 +33,7 @@ const projects = [
         ],
 
         slug: "municipal-wastewater",
-        published: false
+        published: true
     },
 
     {
