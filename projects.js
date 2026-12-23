@@ -443,6 +443,38 @@ published: true
 
     slug: "industrial-flooring",
     published: true
+},
+{
+    id: "P15",
+    title: "Industrial Compressed Air Network Modernization & Capacity Upgrade",
+    location: "Côte d'Ivoire",
+    institution: "Imperial Brands",
+    period: "2018–2019",
+    type: "professional",
+    contribution: "Project Manager",
+
+    domains: ["management"],
+
+    metric: "100%",
+    metricLabel: "Distribution network modernization scope completed",
+
+    description:
+        "Led a C$70K modernization of the compressed air distribution network serving an entire primary workshop, addressing aging infrastructure, leaks and growing demand through parallel installation and a staged transition without requiring a dedicated production shutdown.",
+
+    tools: [
+        "Industrial Utilities",
+        "Compressed Air Systems",
+        "Capital Project Management",
+        "Technical Specifications",
+        "Competitive Tendering",
+        "Parallel Installation",
+        "Contractor Management",
+        "Risk Management",
+        "Operational Continuity"
+    ],
+
+    slug: "industrial-compressed-air",
+    published: true
 }
 
 ];

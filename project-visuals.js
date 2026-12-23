@@ -22,6 +22,7 @@
     P12: ['wine-profitability', 3, 100, 100, 'Illustrative wine quality-testing laboratory'],
     P13: ['student-performance', 4, 0, 0, 'Illustrative university learning environment'],
     P14: ['industrial-flooring', null, 50, 50, 'Illustrative primary processing workshop with industrial flooring'],
+    P15: ['industrial-compressed-air', null, 50, 50, 'Illustrative overhead compressed air distribution pipework'],
     library: ['library', null, 50, 50, 'AI-generated illustration of a professional research library with curved bookshelves and a world map']
   };
   const normalize = str => str.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -30,7 +31,7 @@
     ['historical future climate analytics','P07'],['infrastructure project controls','P10'],
     ['fire alarm workload','P11'],['wine profitability','P12'],['student performance','P13'],
     ['municipal wastewater','P01'],['ammonia fate','P02'],['environmental impact assessment','P03'],
-    ['methane mitigation','P04'],['industrial ventilation','P05'],['industrial flooring rehabilitation','P14'],['bixi demand forecasting','P09']
+    ['methane mitigation','P04'],['industrial ventilation','P05'],['industrial flooring rehabilitation','P14'],['industrial compressed air network','P15'],['bixi demand forecasting','P09']
   ];
   function photo(id, className) {
     const cover = covers[id];
