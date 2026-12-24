@@ -509,6 +509,31 @@ published: true
 
     slug: "primary-plant-modernization",
     published: true
+},
+{
+    id: "P17",
+    title: "Industrial Steam & Condensate Network Modernization",
+    location: "Côte d'Ivoire",
+    institution: "Imperial Brands",
+    period: "2019",
+    type: "professional",
+    contribution: "Project Coordinator",
+    domains: ["management", "industrial"],
+    metric: "−30%",
+    metricLabel: "Absolute fuel consumption · C$140K capital investment",
+    description: "Coordinated the execution of a 60 million FCFA thermal utility modernization project involving complete steam network replacement, condensate recovery improvements and parallel installation to maintain production. The project reduced absolute fuel consumption by 30% while retaining existing boiler capacity.",
+    tools: [
+        "Capital Project Coordination",
+        "Industrial Utilities",
+        "Steam & Condensate Systems",
+        "Energy Efficiency",
+        "Brownfield Execution",
+        "Contractor Coordination",
+        "Commissioning & Testing",
+        "Energy Performance Analysis"
+    ],
+    slug: "industrial-steam-condensate",
+    published: true
 }
 
 ];

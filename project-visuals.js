@@ -24,6 +24,7 @@
     P14: ['industrial-flooring', null, 50, 50, 'Illustrative primary processing workshop with industrial flooring'],
     P15: ['industrial-compressed-air', null, 50, 50, 'Illustrative overhead compressed air distribution pipework'],
     P16: ['primary-plant-modernization', null, 50, 50, 'Illustrative industrial primary processing facility'],
+    P17: ['industrial-steam-condensate', null, 50, 50, 'Illustrative insulated industrial steam and condensate piping'],
     library: ['library', null, 50, 50, 'AI-generated illustration of a professional research library with curved bookshelves and a world map']
   };
   const normalize = str => str.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -32,7 +33,7 @@
     ['historical future climate analytics','P07'],['infrastructure project controls','P10'],
     ['fire alarm workload','P11'],['wine profitability','P12'],['student performance','P13'],
     ['municipal wastewater','P01'],['ammonia fate','P02'],['environmental impact assessment','P03'],
-    ['methane mitigation','P04'],['industrial ventilation','P05'],['industrial flooring rehabilitation','P14'],['industrial compressed air network','P15'],['primary tobacco processing plant modernization','P16'],['bixi demand forecasting','P09']
+    ['methane mitigation','P04'],['industrial ventilation','P05'],['industrial flooring rehabilitation','P14'],['industrial compressed air network','P15'],['primary tobacco processing plant modernization','P16'],['bixi demand forecasting','P09'],['industrial steam condensate network','P17']
   ];
   function photo(id, className) {
     const cover = covers[id];
