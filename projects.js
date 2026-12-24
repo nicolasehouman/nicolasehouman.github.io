@@ -481,7 +481,7 @@ published: true
     title: "Primary Tobacco Processing Plant Modernization & Capacity Expansion",
     location: "Côte d'Ivoire",
     institution: "Imperial Brands",
-    period: "2018–2022 (approx.)",
+    period: "2018–2022",
     type: "professional",
     contribution: "Project Coordinator",
 
