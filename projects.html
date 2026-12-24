@@ -7,13 +7,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="Explore Nicolas Ehouman's environmental engineering, data analytics and project management portfolio.">
+        content="Explore Nicolas Ehouman's environmental engineering, industrial engineering, data analytics and project management portfolio.">
 
     <title>Projects | Nicolas Ehouman</title>
 
-    <link rel="stylesheet" href="style.css">
-    <script src="projects.js?v=20261223-1" defer></script>
-    <script src="project-visuals.js?v=20261221-2"></script>
+    <link rel="stylesheet" href="style.css?v=20261223-disciplines">
+    <script src="projects.js?v=20261223-disciplines" defer></script>
+    <script src="project-visuals.js?v=20261223-disciplines"></script>
     </head>
 
 <body>
@@ -67,7 +67,7 @@
             <p>
                 Explore my academic research, applied analytical studies
                 and professional experience across environmental engineering,
-                data analytics and project management.
+                industrial engineering, data analytics and project management.
             </p>
 
             <div class="library-stats">
@@ -78,8 +78,8 @@
                 </div>
 
                 <div>
-                    <strong>3</strong>
-                    <span>Professional Disciplines</span>
+                    <strong id="total-disciplines">4</strong>
+                    <span>Project Categories</span>
                 </div>
 
             </div>
@@ -111,7 +111,7 @@
                     type="search"
                     id="project-search"
                     class="search-input"
-                    placeholder="Search Python, climate, wastewater, machine learning...">
+                    placeholder="Search Python, climate, industrial utilities, machine learning...">
 
                 <div class="project-filters"
                     role="group"
@@ -129,6 +129,13 @@
                         data-filter="environmental"
                         aria-pressed="false">
                         Environmental Engineering
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="industrial"
+                        aria-pressed="false">
+                        Industrial Engineering
                     </button>
 
                     <button
@@ -257,7 +264,7 @@
             </p>
 
             <p>
-                Environmental Engineering |
+                Engineering |
                 Data Analytics & AI |
                 Project Management
             </p>

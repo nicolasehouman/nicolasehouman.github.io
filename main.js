@@ -225,7 +225,7 @@ function initializeProjectFilters() {
 
     const filters = [
         { label: "All Projects", value: "all" },
-        { label: "Environmental Engineering", value: "environmental" },
+        { label: "Engineering", value: "environmental" },
         { label: "Data Analytics & AI", value: "analytics" },
         { label: "Project Management", value: "management" }
     ];

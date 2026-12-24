@@ -136,7 +136,7 @@ period: "2022–2023",
 type: "professional",
 contribution: "Project Manager",
 
-domains: ["management"],
+domains: ["management", "industrial"],
 
 metric: "10%",
 metricLabel: "Ambient temperature reduction",
@@ -421,7 +421,7 @@ published: true
     type: "professional",
     contribution: "Project Manager",
 
-    domains: ["management"],
+    domains: ["management", "industrial"],
 
     metric: "4,000 m²",
     metricLabel: "Industrial flooring rehabilitated",
@@ -453,7 +453,7 @@ published: true
     type: "professional",
     contribution: "Project Manager",
 
-    domains: ["management"],
+    domains: ["management", "industrial"],
 
     metric: "100%",
     metricLabel: "Distribution network modernization scope completed",
@@ -485,13 +485,13 @@ published: true
     type: "professional",
     contribution: "Project Coordinator",
 
-    domains: ["management"],
+    domains: ["management", "industrial"],
 
     metric: "C$4.6M",
     metricLabel: "Capital modernization program · 50% capacity increase",
 
     description:
-        "Contributed to a major three-phase industrial modernization program involving mechanical equipment replacement, industrial automation and production capacity expansion from 8,000 to 12,000 tonnes annually, while maintaining operational continuity.",
+        "Contributed to a major three-phase industrial modernization program involving mechanical equipment replacement, industrial automation and production capacity expansion from 8,000 to 12,000 tons annually, while maintaining operational continuity.",
 
     tools: [
         "Capital Project Management",
@@ -521,6 +521,7 @@ published: true
 
 const domainLabels = {
     environmental: "Environmental Engineering",
+    industrial: "Industrial Engineering",
     analytics: "Data Analytics & AI",
     management: "Project Management"
 };
@@ -573,6 +574,8 @@ document.addEventListener("DOMContentLoaded", () => {
     let activeDomain = "all";
 
     totalProjects.textContent = projects.length;
+    const totalDisciplines = document.getElementById("total-disciplines");
+    if (totalDisciplines) totalDisciplines.textContent = Object.keys(domainLabels).length;
 
 
     /* =====================================

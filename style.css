@@ -1271,6 +1271,14 @@ button:focus-visible {
 
 }
 
+.domain-tag.industrial {
+
+    background: #ECEAF5;
+
+    color: #514B7B;
+
+}
+
 .domain-tag.analytics {
 
     background: #EAF1F9;
