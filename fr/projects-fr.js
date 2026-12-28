@@ -5,7 +5,7 @@
    Version 1.0
 ========================================= */
 
-const translatedCaseStudies = new Set(["fire-alarm-forecasting", "bixi-optimization", "bixi-demand-forecasting", "wine-profitability", "student-performance", "municipal-wastewater", "ammonia-transport", "wheeler-river-eia", "methane-mitigation", "montreal-extreme-heat", "whitehorse-climate", "industrial-ventilation", "industrial-flooring", "industrial-compressed-air", "industrial-steam-condensate", "primary-plant-modernization"]);
+const translatedCaseStudies = new Set(["fire-alarm-forecasting", "bixi-optimization", "bixi-demand-forecasting", "wine-profitability", "student-performance", "municipal-wastewater", "ammonia-transport", "wheeler-river-eia", "methane-mitigation", "montreal-extreme-heat", "whitehorse-climate", "industrial-ventilation", "industrial-flooring", "industrial-compressed-air", "industrial-steam-condensate", "primary-plant-modernization", "infrastructure-project-controls"]);
 
 const projects = [
   {
@@ -312,36 +312,36 @@ const projects = [
   },
   {
     "id": "P10",
-    "title": "Contrôle de projets d’infrastructures et aide à la décision",
-    "location": "Montréal, Québec",
-    "institution": "Expérience professionnelle",
+    "title": "Amélioration des processus de gestion de projets d’infrastructures",
+    "location": "Canada",
+    "institution": "Les Ponts Jacques Cartier et Champlain Incorporée (PJCCI)",
     "period": "2026",
     "type": "professional",
-    "contribution": "Stage en gestion de projets",
+    "contribution": "Assistant gestion de projets",
     "domains": [
-      "management",
-      "analytics"
+        "management",
+        "analytics"
     ],
-    "metric": "Contrôle de projets",
-    "metricLabel": "Coûts, échéanciers et risques",
-    "description": "Soutien à la coordination et au contrôle de projets, incluant les prévisions budgétaires, le suivi des échéanciers et des risques, la gestion de l’information et les outils d’aide à la décision.",
+    "metric": "~400",
+    "metricLabel": "Affectations centralisées dans plus de 20 projets",
+    "description": "Développement de deux améliorations : analyse historique de la capacité d’exécution des entrepreneurs pour fiabiliser les prévisions de dépenses, et centralisation de près de 400 affectations dans plus de 20 projets d’infrastructures.",
     "tools": [
-      "Excel",
-      "SharePoint",
-      "Prévisions budgétaires",
-      "Contrôle des coûts",
-      "Gestion des échéanciers",
-      "Gestion des risques"
+        "Excel",
+        "Power BI",
+        "SharePoint",
+        "Prévisions financières",
+        "Modélisation statistique",
+        "Amélioration des processus"
     ],
     "slug": "infrastructure-project-controls",
-    "published": false,
-    "searchAliases": "Infrastructure Project Controls & Decision Support Professional Experience Excel SharePoint Budget Forecasting Cost Control Project Scheduling Risk Management",
+    "published": true,
+    "searchAliases": "Business Process Improvement in Infrastructure Project Management Excel Power BI SharePoint financial forecasting process improvement",
     "cover": {
-      "file": "covers-3.png",
-      "x": 100,
-      "y": 0,
-      "size": "200% 200%",
-      "alt": "Illustration : Inspection d’une infrastructure de pont"
+        "file": "covers-3.png",
+        "x": 100,
+        "y": 0,
+        "size": "200% 200%",
+        "alt": "Illustration : infrastructure de pont"
     }
   },
   {

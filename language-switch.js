@@ -4,7 +4,7 @@
   if (!script) return;
   const root = new URL('.', script.src);
   const isFrench = document.documentElement.lang.toLowerCase().startsWith('fr');
-  const translatedCaseStudies = new Set(["fire-alarm-forecasting", "bixi-optimization", "bixi-demand-forecasting", "wine-profitability", "student-performance", "municipal-wastewater", "ammonia-transport", "wheeler-river-eia", "methane-mitigation", "montreal-extreme-heat", "whitehorse-climate", "industrial-ventilation", "industrial-flooring", "industrial-compressed-air", "industrial-steam-condensate", "primary-plant-modernization"]);
+  const translatedCaseStudies = new Set(["fire-alarm-forecasting", "bixi-optimization", "bixi-demand-forecasting", "wine-profitability", "student-performance", "municipal-wastewater", "ammonia-transport", "wheeler-river-eia", "methane-mitigation", "montreal-extreme-heat", "whitehorse-climate", "industrial-ventilation", "industrial-flooring", "industrial-compressed-air", "industrial-steam-condensate", "primary-plant-modernization", "infrastructure-project-controls"]);
   const caseMatch = location.pathname.match(/\/projects\/([^/]+)\.html$/);
   const caseSlug = caseMatch?.[1];
   if (caseSlug && !translatedCaseStudies.has(caseSlug)) return;

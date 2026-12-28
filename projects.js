@@ -281,33 +281,19 @@ published: true
 
     {
         id: "P10",
-        title: "Infrastructure Project Controls & Decision Support",
-        location: "Montréal, Québec",
-        institution: "Professional Experience",
+        title: "Business Process Improvement in Infrastructure Project Management",
+        location: "Canada",
+        institution: "Jacques Cartier and Champlain Bridges Incorporated (JCCBI)",
         period: "2026",
         type: "professional",
-        contribution: "Project internship",
-
+        contribution: "Project management intern",
         domains: ["management", "analytics"],
-
-        metric: "Project Controls",
-        metricLabel: "Cost, schedule and risk",
-
-        description:
-            "Project coordination and controls support involving budget forecasting, schedule monitoring, risk tracking, information management and decision-support tools.",
-
-        tools: [
-            "Excel",
-            "SharePoint",
-            "Budget Forecasting",
-            "Cost Control",
-            "Project Scheduling",
-            "Risk Management"
-        ],
-
-      
+        metric: "~400",
+        metricLabel: "Assignment records centralized across 20+ projects",
+        description: "Developed two process improvements: historical contractor performance analysis to strengthen expenditure forecasting, and a centralized assignment directory covering nearly 400 records across 20+ infrastructure projects.",
+        tools: ["Excel", "Power BI", "SharePoint", "Financial Forecasting", "Statistical Modeling", "Process Improvement"],
         slug: "infrastructure-project-controls",
-        published: false
+        published: true
     },
 
     {
