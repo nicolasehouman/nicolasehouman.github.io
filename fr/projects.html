@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="fr-CA">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Découvrez le portfolio de Nicolas Ehouman : génie de l’environnement, génie industriel, analyse de données et gestion de projets.">
+
+    <title>Projets | Nicolas Ehouman</title>
+
+    <link rel="stylesheet" href="../style.css?v=20261223-disciplines">
+    <link rel="stylesheet" href="../project-visuals.css">
+    <link rel="alternate" hreflang="en" href="https://nicolasehouman.github.io/projects.html">
+    <link rel="alternate" hreflang="fr-CA" href="https://nicolasehouman.github.io/fr/projects.html">
+    <script src="projects-fr.js?v=20261228-3g" defer></script>
+    <script src="../language-switch.js?v=20261228-3g" defer></script>
+    </head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="brand">
+                <span class="logo">NE</span>
+
+                <span class="brand-name">
+                    Nicolas Ehouman
+                    <small>E.I.T. | PMP®</small>
+                </span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#about">À propos</a></li>
+                <li><a href="index.html#expertise">Expertise</a></li>
+                <li><a href="projects.html" class="active">Projets</a></li>
+                <li><a href="index.html#competencies">Compétences</a></li>
+                <li><a href="index.html#credentials">Qualifications</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE INTRODUCTION -->
+
+    <section class="page-hero pv-library-hero">
+        <div class="pv-photo pv-library-backdrop pv-library-photo" role="img" aria-label="Illustration d’une bibliothèque professionnelle" style="background-image:url(../assets/images/projects/library-cover.png)"></div>
+
+        <div class="container">
+
+            <a href="index.html" class="breadcrumb">
+                Accueil
+            </a>
+
+            <span class="breadcrumb-divider"> / Projets</span>
+
+            <p class="eyebrow">PORTFOLIO PROFESSIONNEL</p>
+
+            <h1>Bibliothèque de projets</h1>
+
+            <p>
+                Découvrez mes recherches universitaires, mes études appliquées et mon expérience professionnelle en génie de l’environnement, génie industriel, analyse de données et gestion de projets.
+            </p>
+
+            <div class="library-stats">
+
+                <div>
+                    <strong id="total-projects">0</strong>
+                    <span>Projets et expériences</span>
+                </div>
+
+                <div>
+                    <strong id="total-disciplines">4</strong>
+                    <span>Catégories de projets</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECT LIBRARY -->
+
+    <main class="section project-library">
+
+        <div class="container">
+
+            <p class="section-label">
+                DÉCOUVRIR MES RÉALISATIONS
+            </p>
+
+            <h2>Ingénierie, analyse de données et réalisation de projets</h2>
+
+            <div class="library-controls">
+
+                <label for="project-search">
+                    Rechercher des projets
+                </label>
+
+                <input
+                    type="search"
+                    id="project-search"
+                    class="search-input"
+                    placeholder="Ex. Python, climat, utilités industrielles, apprentissage automatique…">
+
+                <div class="project-filters"
+                    role="group"
+                    aria-label="Filtrer les projets par domaine">
+
+                    <button
+                        class="filter-button active"
+                        data-filter="all"
+                        aria-pressed="true">
+                        Tous les projets
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="environmental"
+                        aria-pressed="false">
+                        Génie de l’environnement
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="industrial"
+                        aria-pressed="false">
+                        Génie industriel
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="analytics"
+                        aria-pressed="false">
+                        Analyse de données et IA
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="management"
+                        aria-pressed="false">
+                        Gestion de projets
+                    </button>
+
+                </div>
+
+                <label for="project-type">
+                    Type de projet
+                </label>
+
+                <select id="project-type" class="type-select">
+
+                    <option value="all">
+                        Tous les types de projets
+                    </option>
+
+                    <option value="academic">
+                        Projets universitaires
+                    </option>
+
+                    <option value="study">
+                        Études universitaires appliquées
+                    </option>
+
+                    <option value="professional">
+                        Expérience professionnelle
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- RESULT COUNT -->
+
+            <p id="project-count"
+                class="filter-result-count"
+                aria-live="polite">
+            </p>
+
+
+            <!-- DYNAMIC PROJECT CARDS -->
+
+            <div id="project-library-grid"
+                class="project-library-grid">
+            </div>
+
+
+            <!-- EMPTY SEARCH STATE -->
+
+            <div id="no-projects"
+                class="empty-state"
+                hidden>
+
+                <h3>Aucun projet correspondant</h3>
+
+                <p>
+                    Essayez un autre mot-clé ou modifiez les filtres.
+                </p>
+
+                <button id="reset-filters"
+                    class="btn btn-primary">
+                    Réinitialiser les filtres
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact">
+
+        <div class="container">
+
+            <h2>Mes réalisations vous intéressent?</h2>
+
+            <p>
+                Échangeons sur l’ingénierie, les solutions analytiques et la réalisation de projets.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="index.html#contact">
+                    Me contacter
+                </a>
+
+                <a href="https://github.com/nicolasehouman"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                &copy; 2026 Nicolas Ehouman.
+                Tous droits réservés.
+            </p>
+
+            <p>
+                Ingénierie |
+                Analyse de données et IA |
+                Gestion de projets
+            </p>
+
+            <p class="pv-cover-disclosure">Les images de couverture sont des illustrations générées par IA.</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

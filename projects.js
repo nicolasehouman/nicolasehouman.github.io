@@ -519,7 +519,7 @@ published: true
     type: "professional",
     contribution: "Project Coordinator",
     domains: ["management", "industrial"],
-    metric: "−30%",
+    metric: "-30%",
     metricLabel: "Absolute fuel consumption · C$140K capital investment",
     description: "Coordinated the execution of a 60 million FCFA thermal utility modernization project involving complete steam network replacement, condensate recovery improvements and parallel installation to maintain production. The project reduced absolute fuel consumption by 30% while retaining existing boiler capacity.",
     tools: [

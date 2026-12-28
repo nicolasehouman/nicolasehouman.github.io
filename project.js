@@ -423,3 +423,12 @@ function initializeImageLightbox() {
     script.src = new URL("project-visuals.js", document.currentScript.src).href;
     document.head.appendChild(script);
 })();
+// Load bilingual project navigation
+(() => {
+    const script = document.createElement("script");
+    script.src = new URL(
+        "language-switch.js?v=20261228-3g",
+        document.currentScript.src
+    ).href;
+    document.head.appendChild(script);
+})();

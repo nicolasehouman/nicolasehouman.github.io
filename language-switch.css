@@ -1,0 +1,48 @@
+/* The language control inherits the portfolio's navy/teal visual identity. */
+.header .navbar.has-language-switch { gap: 13px; }
+.portfolio-language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  flex-shrink: 0;
+  border: 1px solid rgba(213,224,234,.35);
+  border-radius: 7px;
+  white-space: nowrap;
+}
+.portfolio-language-switch .portfolio-language-option {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 29px;
+  padding: 5px 6px;
+  border-radius: 4px;
+  color: #d4e0ea;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.portfolio-language-switch .is-current { background: #16877c; color: #fff; }
+.portfolio-language-switch a:hover { background: rgba(105,197,187,.17); color: #fff; }
+.portfolio-language-switch a:focus-visible { outline: 2px solid #69c5bb; outline-offset: 2px; }
+@media (min-width: 769px) {
+  .header .navbar.has-language-switch { flex-wrap: wrap; }
+  .header .navbar.has-language-switch .nav-links { gap: clamp(9px, 1vw, 16px); flex-wrap: wrap; }
+}
+@media (max-width: 768px) {
+  .header .navbar.has-language-switch { display: grid; grid-template-columns: minmax(0,1fr) auto auto; gap: 8px; }
+  .has-language-switch > .brand { grid-column: 1; grid-row: 1; min-width: 0; gap: 7px; }
+  .has-language-switch > .brand .brand-name { min-width: 0; overflow-wrap: normal; font-size: 14px; }
+  .has-language-switch > .brand .logo { flex-shrink: 0; width: 38px; height: 38px; font-size: 18px; }
+  .has-language-switch > .portfolio-language-switch { grid-column: 2; grid-row: 1; }
+  .has-language-switch > .mobile-menu-button { grid-column: 3; grid-row: 1; }
+  .has-language-switch > .nav-links { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (max-width: 360px) {
+  .header .navbar.has-language-switch { gap: 5px; }
+  .portfolio-language-switch .portfolio-language-option { min-width: 24px; padding: 4px; }
+  .has-language-switch > .brand .logo { width: 32px; height: 32px; font-size: 16px; }
+  .has-language-switch > .brand .brand-name { font-size: 13px; }
+  .has-language-switch > .brand .brand-name small { font-size: 10px; }
+}
